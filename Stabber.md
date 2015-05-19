@@ -1,4 +1,4 @@
-## How I use Stabber to get mixed C++ and Assembly listings
+## How I use Stabber to get mixed C/C++ and Assembly listings
 
 Sometimes it is useful to get a mixed C and Assembly list file as a reference when debugging. Since the gcc6809 didn't get me the output I wanted I wrote a small text processor called 'stabber' to interpret the debug information in the assembly output and insert lines of source code from the C/C++ file.
 
