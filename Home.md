@@ -1,6 +1,9 @@
 # The VectrexTutorial wiki!
 
-Here I (will) collect some insights and thoughts about my Vectrexes and how to to put software on them.
+Here I (will) collect some insights and thoughts about my Vectrexes and how to to put software on them. 
+
+### New pages
+[[Stabber]] on how to get mixed C/C++/Assembler list files.
 
 ## Mame / Mess / Ume
 I am looking into using Mame (or one of its derivates: Mess, Ume etc) for debugging since the Vectrex is a bit closed for things such as debug printouts and stack traces etc. It has a very nice assembler level debugger window and is capable of single step, breakpoints and memory inspections. Almost perfect for some homebrew develoment. Hints if you want to try it:
